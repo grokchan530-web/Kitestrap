@@ -2,7 +2,7 @@
 {
     public enum BootstrapperIcon
     {
-        [EnumName(StaticName = "Corestrap")]
+        [EnumName(StaticName = "Kitestrap")]
         IconBloxstrap,
         [EnumName(StaticName = "2008")]
         Icon2008,

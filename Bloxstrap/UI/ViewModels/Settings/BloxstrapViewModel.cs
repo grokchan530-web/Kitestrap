@@ -8,33 +8,11 @@ namespace Bloxstrap.UI.ViewModels.Settings
 {
     public class BloxstrapViewModel : NotifyPropertyChangedViewModel
     {
-        public WebEnvironment[] WebEnvironments => Enum.GetValues<WebEnvironment>();
-
         public bool UpdateCheckingEnabled
         {
             get => App.Settings.Prop.CheckForUpdates;
             set => App.Settings.Prop.CheckForUpdates = value;
         }
-
-        public bool AnalyticsEnabled
-        {
-            get => App.Settings.Prop.EnableAnalytics;
-            set => App.Settings.Prop.EnableAnalytics = value;
-        }
-
-        public WebEnvironment WebEnvironment
-        {
-            get => App.Settings.Prop.WebEnvironment;
-            set => App.Settings.Prop.WebEnvironment = value;
-        }
-
-        public bool NewsfeedEnabled
-        {
-            get => App.Settings.Prop.ShowNewsfeed;
-            set => App.Settings.Prop.ShowNewsfeed = value;
-        }
-
-        public Visibility WebEnvironmentVisibility => App.Settings.Prop.DeveloperMode ? Visibility.Visible : Visibility.Collapsed;
 
         public bool ShouldExportConfig { get; set; } = true;
 
@@ -48,7 +26,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
 
             var dialog = new SaveFileDialog 
             { 
-                FileName = $"corestrap-export-{timestamp}.zip",
+                FileName = $"kitestrap-export-{timestamp}.zip",
                 Filter = $"{Strings.FileTypes_ZipArchive}|*.zip" 
             };
 

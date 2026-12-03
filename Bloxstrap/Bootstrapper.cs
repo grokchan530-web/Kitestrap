@@ -74,9 +74,9 @@ namespace Bloxstrap
         public bool IsStudioLaunch => _launchMode != LaunchMode.Player;
 
         public string MutexName => $"{MutexNamePrefix}-{_launchMode}";
-        public string BackgroundUpdaterMutexName => $"Bloxstrap-BackgroundUpdater-{_launchMode}";
+        public string BackgroundUpdaterMutexName => $"{App.ProjectName}-BackgroundUpdater-{_launchMode}";
 
-        public string MutexNamePrefix { get; set; } = "Bloxstrap-Bootstrapper";
+        public string MutexNamePrefix { get; set; } = $"{App.ProjectName}-Bootstrapper";
         public bool QuitIfMutexExists { get; set; } = false;
         #endregion
 
@@ -372,8 +372,6 @@ namespace Bloxstrap
 
                 Deployment.Channel = channel;
 
-                if (!Deployment.IsDefaultChannel)
-                    App.SendStat("robloxChannel", channel);
             }
             else
             {
@@ -770,7 +768,7 @@ namespace Bloxstrap
             // i don't like this, but there isn't much better way of doing it /shrug
             if (Process.GetProcessesByName(App.ProjectName).Length > 1)
             {
-                App.Logger.WriteLine(LOG_IDENT, $"More than one Corestrap instance running, aborting update check");
+                App.Logger.WriteLine(LOG_IDENT, $"More than one Kitestrap instance running, aborting update check");
                 return false;
             }
 
@@ -804,7 +802,7 @@ namespace Bloxstrap
             try
             {
 #if DEBUG_UPDATER
-                string downloadLocation = Path.Combine(Paths.TempUpdates, "Bloxstrap.exe");
+                string downloadLocation = Path.Combine(Paths.TempUpdates, $"{App.ProjectName}.exe");
 
                 Directory.CreateDirectory(Paths.TempUpdates);
 
@@ -1561,11 +1559,10 @@ namespace Bloxstrap
 
                     if (ex.GetType() == typeof(ChecksumFailedException))
                     {
-                        App.SendStat("packageDownloadState", "httpFail");
 
                         Frontend.ShowConnectivityDialog(
                             Strings.Dialog_Connectivity_UnableToDownload,
-                            String.Format(Strings.Dialog_Connectivity_UnableToDownloadReason, "[https://corestrap.app/wiki/help/corestrap-cannot-download-roblox/](https://corestrap.app/wiki/help/corestrap-cannot-download-roblox/)"),
+                            String.Format(Strings.Dialog_Connectivity_UnableToDownloadReason, $"[Kitestrap issues]({StaticContent.HelpURL})"),
                             MessageBoxImage.Error,
                             ex
                         );

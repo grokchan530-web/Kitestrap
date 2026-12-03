@@ -28,7 +28,6 @@ namespace Bloxstrap
 
         public bool CreateStartMenuShortcuts = true;
 
-        public bool EnableAnalytics = true;
 
         public bool IsImplicitInstall = false;
 
@@ -100,14 +99,10 @@ namespace Bloxstrap
             App.State.Load(false);
             App.FastFlags.Load(false);
 
-            App.Settings.Prop.EnableAnalytics = EnableAnalytics;
 
             App.Settings.Save();
 
             App.Logger.WriteLine(LOG_IDENT, "Installation finished");
-
-            if (!IsImplicitInstall)
-                App.SendStat("installAction", "install");
         }
 
         private bool ValidateLocation()
@@ -355,7 +350,6 @@ namespace Bloxstrap
                 });
             }
 
-            App.SendStat("installAction", "uninstall");
         }
 
         public static void HandleUpgrade()
@@ -514,28 +508,6 @@ namespace Bloxstrap
                         }
                     }
 
-                    string oldDesktopPath = Path.Combine(Paths.Desktop, "Play Roblox.lnk");
-                    string oldStartPath = Path.Combine(Paths.WindowsStartMenu, "Bloxstrap");
-
-                    if (File.Exists(oldDesktopPath))
-                        File.Move(oldDesktopPath, DesktopShortcut, true);
-
-                    if (Directory.Exists(oldStartPath))
-                    {
-                        try
-                        {
-                            Directory.Delete(oldStartPath, true);
-                        }
-                        catch (Exception ex)
-                        {
-                            App.Logger.WriteException(LOG_IDENT, ex);
-                        }
-
-                        Shortcut.Create(Paths.Application, "", StartMenuShortcut);
-                    }
-
-                    Registry.CurrentUser.DeleteSubKeyTree("Software\\Bloxstrap", false);
-
                     WindowsRegistry.RegisterPlayer();
                 }
 
@@ -585,49 +557,6 @@ namespace Bloxstrap
                     App.FastFlags.SetValue("FFlagDebugGraphicsPreferD3D11FL10", null);
                 }
 
-                if (Utilities.CompareVersions(existingVer, "2.12.0") == VersionComparison.LessThan)
-                {
-                    // v2.12.0 --- the rename from Bloxstrap to Corestrap (oh man)
-
-                    // do an effective re-install; create new shortcuts and update the reg key
-                    var installer = new Installer();
-                    installer.InstallLocation = Paths.Base;
-                    installer.IsImplicitInstall = true;
-                    installer.DoInstall();
-
-                    if (App.Settings.Prop.BootstrapperTitle == "Bloxstrap")
-                        App.Settings.Prop.BootstrapperTitle = App.ProjectName;
-
-                    // clean up old version remnants that'll get left behind with the old name
-                    var paths = new List<string>()
-                    {
-                        Paths.Application,
-                        DesktopShortcut,
-                        StartMenuShortcut
-                    };
-
-                    foreach (string path in paths)
-                    {
-                        string filename = Path.GetFileName(path);
-                        string oldFilename = filename.Replace(App.ProjectName, "Bloxstrap");
-
-                        string oldPath = path.Replace(filename, oldFilename);
-
-                        try
-                        {
-                            File.Delete(oldPath);
-                        }
-                        catch
-                        {
-                        }
-                    }
-
-                    // TODO: translation?
-                    Frontend.ShowMessageBox(
-                        $"As of November 28th 2026, Bloxstrap has been renamed to Corestrap. Read [the news]({StaticContent.WebsiteBase}/newsletter/2026-11-28-bloxstrap-is-now-corestrap) to learn more about the change.",
-                        MessageBoxImage.Information);
-                }
-
                 App.Settings.Save();
                 App.FastFlags.Save();
                 App.State.Save();
@@ -643,7 +572,6 @@ namespace Bloxstrap
             if (currentVer is null)
                 return;
 
-            App.SendStat("installAction", "upgrade");
 
             if (isAutoUpgrade)
             {
@@ -668,8 +596,7 @@ namespace Bloxstrap
                         releaseNoteVersion = currentVer;
                     }
 
-                    // TODO: this is obsolete now
-                    Utilities.ShellExecute($"https://github.com/{App.ProjectRepository}/wiki/Release-notes-for-Corestrap-v{releaseNoteVersion}");
+                    Utilities.ShellExecute($"{StaticContent.DownloadURL}/tag/v{releaseNoteVersion}");
                 }
 #pragma warning restore CS0162 // Unreachable code detected
             }

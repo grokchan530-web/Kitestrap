@@ -80,7 +80,6 @@ namespace Bloxstrap.UI.ViewModels.Settings
             { @"content\sounds\impact_water.mp3",             "Sounds.Empty.mp3"    }
         });
 
-        public EmojiModPresetTask EmojiFontTask { get; } = new();
 
         public EnumModPresetTask<Enums.CursorType> CursorTypeTask { get; } = new("CursorType", new()
         {

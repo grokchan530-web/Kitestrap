@@ -14,7 +14,6 @@ namespace Bloxstrap
 
         public readonly ActivityWatcher? ActivityWatcher;
 
-        public readonly DiscordRichPresence? RichPresence;
 
         public Watcher()
         {
@@ -64,8 +63,6 @@ namespace Bloxstrap
                     };
                 }
 
-                if (App.Settings.Prop.UseDiscordRichPresence)
-                    RichPresence = new(ActivityWatcher);
             }
 
             _notifyIcon = new(this);
@@ -126,7 +123,6 @@ namespace Bloxstrap
             App.Logger.WriteLine("Watcher::Dispose", "Disposing Watcher");
 
             _notifyIcon?.Dispose();
-            RichPresence?.Dispose();
 
             GC.SuppressFinalize(this);
         }
