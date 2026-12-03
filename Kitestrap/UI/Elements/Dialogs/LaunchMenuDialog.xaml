@@ -13,7 +13,7 @@
         Title="Kitestrap"
         MinWidth="0"
         MinHeight="0"
-        Height="420"
+        Height="470"
         SizeToContent="Width"
         ResizeMode="NoResize"
         Background="{ui:ThemeResource ApplicationBackgroundBrush}"
@@ -64,6 +64,7 @@
                         </Grid>
                     </ui:Card>
 
+                    <ui:Button Margin="0,12,0,0" Content="Games and accounts" HorizontalAlignment="Center" Click="OpenGames_Click" />
                     <ui:Hyperlink Margin="0,16,0,0" Icon="Settings28" Content="{x:Static resources:Strings.Common_Settings}" Command="{Binding LaunchSettingsCommand, Mode=OneTime}" HorizontalAlignment="Center" />
                 </StackPanel>
 

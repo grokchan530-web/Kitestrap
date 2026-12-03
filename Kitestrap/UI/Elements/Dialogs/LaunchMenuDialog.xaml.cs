@@ -46,6 +46,7 @@ namespace Kitestrap.UI.Elements.Dialogs
             Logo.Source = new BitmapImage(new Uri($"pack://application:,,,/Resources/{logoFilename}"));
         }
 
+        private void OpenGames_Click(object sender, RoutedEventArgs e) => new GamesDialog { Owner = this }.ShowDialog();
     }
 }
 
