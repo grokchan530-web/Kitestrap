@@ -3,7 +3,7 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:base="clr-namespace:Kitestrap.UI.Elements.Base"
     xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
-    Title="Games" Width="640" Height="560" MinWidth="420" MinHeight="460"
+    Title="Games" Width="940" Height="690" MinWidth="640" MinHeight="500"
     Background="{ui:ThemeResource ApplicationBackgroundBrush}"
     ExtendsContentIntoTitleBar="True" WindowStartupLocation="CenterOwner">
     <DockPanel>
@@ -15,35 +15,68 @@
                 <RowDefinition Height="*" />
                 <RowDefinition Height="Auto" />
             </Grid.RowDefinitions>
-            <StackPanel>
-                <TextBlock Text="Find a Roblox experience" FontSize="20" FontWeight="SemiBold" />
-                <DockPanel Margin="0,8,0,8">
-                    <ui:Button DockPanel.Dock="Right" Content="Search" Margin="8,0,0,0" Click="Search_Click" />
-                    <TextBox x:Name="SearchBox" MaxLength="100" AutomationProperties.Name="Search for Roblox games" KeyDown="SearchBox_KeyDown" />
-                </DockPanel>
-                <WrapPanel>
-                    <ui:Button x:Name="FavoritesButton" Content="Favorites" Click="Favorites_Click" />
-                    <ui:Button Content="Roblox Discover" Margin="8,0,0,0" Click="Discover_Click" />
-                    <ui:Button Content="Switch account" Margin="8,0,0,0" Click="SwitchAccount_Click" ToolTip="On Roblox Home, open the gear menu and select Switch Account." />
-                    <ui:Button Content="Quick Login" Margin="8,0,0,0" Click="QuickLogin_Click" ToolTip="On Roblox, choose Log In with Another Device." />
-                </WrapPanel>
-            </StackPanel>
-            <TextBlock x:Name="StatusText" Grid.Row="1" Margin="0,10,0,8"
-                TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" />
-            <ListBox x:Name="GamesList" Grid.Row="2" DisplayMemberPath="Name"
+            <Border Padding="16" CornerRadius="12" Background="{DynamicResource CardBackgroundFillColorDefaultBrush}">
+                <StackPanel>
+                    <DockPanel>
+                        <ui:Button DockPanel.Dock="Right" Content="Roblox accounts" Margin="8,0,0,0" Click="SwitchAccount_Click" />
+                        <TextBlock Text="Play Roblox" FontSize="26" FontWeight="SemiBold" VerticalAlignment="Center" />
+                    </DockPanel>
+                    <TextBlock Text="Game name or place ID" Margin="0,12,0,4" />
+                    <DockPanel>
+                        <ui:Button DockPanel.Dock="Right" Content="Find games" Margin="8,0,0,0" Appearance="Primary" Click="Search_Click" />
+                        <TextBox x:Name="SearchBox" MaxLength="100" AutomationProperties.Name="Game name or place ID" KeyDown="SearchBox_KeyDown" />
+                    </DockPanel>
+                    <WrapPanel Margin="0,12,0,0">
+                        <ui:Button x:Name="OpenButton" Content="Play on Roblox" Appearance="Primary" Click="OpenGame_Click" IsEnabled="False" />
+                        <ui:Button x:Name="FavoriteButton" Content="Add favorite" Margin="8,0,0,0" Click="ToggleFavorite_Click" IsEnabled="False" />
+                        <ui:Button Content="Quick Login" Margin="8,0,0,0" Click="QuickLogin_Click" />
+                    </WrapPanel>
+                </StackPanel>
+            </Border>
+            <DockPanel Grid.Row="1" Margin="0,14,0,8">
+                <ui:Button DockPanel.Dock="Right" Content="Favorites" Click="Favorites_Click" />
+                <TextBlock x:Name="StatusText" VerticalAlignment="Center" Margin="0,0,12,0"
+                    TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" />
+            </DockPanel>
+            <ListBox x:Name="GamesList" Grid.Row="2" BorderThickness="0" Background="Transparent"
                 SelectionChanged="GamesList_SelectionChanged" AutomationProperties.Name="Games"
-                ScrollViewer.HorizontalScrollBarVisibility="Disabled" />
-            <StackPanel Grid.Row="3" Margin="0,10,0,0">
-                <WrapPanel>
-                    <ui:Button x:Name="OpenButton" Content="Open game" Appearance="Primary" Click="OpenGame_Click" IsEnabled="False" />
-                    <ui:Button x:Name="FavoriteButton" Content="Add favorite" Margin="8,0,0,0" Click="ToggleFavorite_Click" IsEnabled="False" />
-                </WrapPanel>
-                <TextBlock Text="Private server" FontWeight="SemiBold" Margin="0,14,0,4" />
-                <DockPanel>
-                    <ui:Button DockPanel.Dock="Right" Content="Join via Roblox" Margin="8,0,0,0" Click="JoinPrivateServer_Click" />
-                    <TextBox x:Name="InviteBox" MaxLength="2048" AutomationProperties.Name="Roblox private server invite link" ToolTip="Paste a Roblox private server invite link." />
-                </DockPanel>
-            </StackPanel>
+                ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.CanContentScroll="False">
+                <ListBox.ItemsPanel>
+                    <ItemsPanelTemplate><WrapPanel /></ItemsPanelTemplate>
+                </ListBox.ItemsPanel>
+                <ListBox.ItemContainerStyle>
+                    <Style TargetType="ListBoxItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
+                        <Setter Property="Margin" Value="0,0,10,10" />
+                        <Setter Property="Padding" Value="4" />
+                    </Style>
+                </ListBox.ItemContainerStyle>
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Width="142" ToolTip="{Binding Name}">
+                            <Border Height="126" CornerRadius="8" Background="{DynamicResource CardBackgroundFillColorDefaultBrush}">
+                                <Grid>
+                                    <TextBlock Text="◇" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="28"
+                                        Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
+                                    <Image Source="{Binding IconUrl, TargetNullValue={x:Null}}" Stretch="UniformToFill"
+                                        RenderOptions.BitmapScalingMode="HighQuality" />
+                                </Grid>
+                            </Border>
+                            <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" Margin="2,6,2,2" />
+                            <TextBlock Text="{Binding PlaceId, StringFormat='Place {0}'}" Margin="2,0"
+                                Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
+                        </StackPanel>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+            <Border Grid.Row="3" Padding="14" CornerRadius="10" Background="{DynamicResource CardBackgroundFillColorDefaultBrush}" Margin="0,8,0,0">
+                <StackPanel>
+                    <TextBlock Text="Join a private server" FontWeight="SemiBold" Margin="0,0,0,6" />
+                    <DockPanel>
+                        <ui:Button DockPanel.Dock="Right" Content="Open invite" Margin="8,0,0,0" Click="JoinPrivateServer_Click" />
+                        <TextBox x:Name="InviteBox" MaxLength="2048" AutomationProperties.Name="Roblox private server invite link" ToolTip="Paste a Roblox private server invite link." />
+                    </DockPanel>
+                </StackPanel>
+            </Border>
         </Grid>
     </DockPanel>
 </base:WpfUiWindow>

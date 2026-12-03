@@ -59,7 +59,7 @@ public partial class GamesDialog
 
         if (query.Contains("://", StringComparison.Ordinal) || query.Contains("roblox.com/", StringComparison.OrdinalIgnoreCase))
         {
-            StatusText.Text = "Search by game name. Use the private server field for invite links.";
+            StatusText.Text = "Search by game name or place ID. Use the private server field for invite links.";
             return;
         }
 
@@ -82,7 +82,7 @@ public partial class GamesDialog
         catch (Exception ex) when (ex is HttpRequestException or JsonException or OperationCanceledException or KeyNotFoundException or InvalidOperationException)
         {
             if (!request.IsCancellationRequested)
-                StatusText.Text = "Roblox search is unavailable. Try again or open Roblox Discover.";
+                StatusText.Text = "Roblox search is unavailable. Try again in a moment.";
         }
         finally
         {
@@ -124,7 +124,7 @@ public partial class GamesDialog
     private void OpenGame_Click(object sender, RoutedEventArgs e)
     {
         if (GamesList.SelectedItem is GameBrowserEntry { PlaceId: > 0 } game)
-            OpenRoblox($"https://www.roblox.com/games/{game.PlaceId}");
+            ShowRoblox($"https://www.roblox.com/games/{game.PlaceId}", "Select Play on Roblox to launch this experience with the account signed in here.");
     }
 
     private void JoinPrivateServer_Click(object sender, RoutedEventArgs e)
@@ -137,35 +137,16 @@ public partial class GamesDialog
             return;
         }
 
-        if (OpenRoblox(url))
-            InviteBox.Clear();
+        InviteBox.Clear();
+        ShowRoblox(url, "Roblox will check your account’s access to this private server.");
     }
 
-    private void Discover_Click(object sender, RoutedEventArgs e) => OpenRoblox("https://www.roblox.com/discover");
+    private void SwitchAccount_Click(object sender, RoutedEventArgs e) =>
+        ShowRoblox("https://www.roblox.com/home", "On Roblox Home, open the gear menu and choose Switch Account.");
 
-    private void SwitchAccount_Click(object sender, RoutedEventArgs e)
-    {
-        if (OpenRoblox("https://www.roblox.com/home"))
-            StatusText.Text = "On Roblox Home, open the gear menu and choose Switch Account.";
-    }
+    private void QuickLogin_Click(object sender, RoutedEventArgs e) =>
+        ShowRoblox("https://www.roblox.com/login", "Choose Log In with Another Device on Roblox. Approve the code on a device you’re already signed in to.");
 
-    private void QuickLogin_Click(object sender, RoutedEventArgs e)
-    {
-        if (OpenRoblox("https://www.roblox.com/login"))
-            StatusText.Text = "On Roblox’s sign-in page, choose Log In with Another Device.";
-    }
-
-    private bool OpenRoblox(string url)
-    {
-        try
-        {
-            Utilities.ShellExecute(url);
-            return true;
-        }
-        catch (System.ComponentModel.Win32Exception)
-        {
-            StatusText.Text = "Could not open Roblox in your browser.";
-            return false;
-        }
-    }
+    private void ShowRoblox(string url, string guidance) =>
+        new RobloxSessionDialog(url, guidance) { Owner = this }.ShowDialog();
 }
