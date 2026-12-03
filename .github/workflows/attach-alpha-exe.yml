@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: e6bb2e2045c9133c4f8cd6d833b4ed0bf37378d2
+          ref: ${{ github.sha }}
           submodules: true
           persist-credentials: false
 
@@ -22,7 +22,7 @@ jobs:
       - name: Publish Windows x64
         shell: pwsh
         run: |
-          dotnet publish Kitestrap/Kitestrap.csproj -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:CommitHash=e6bb2e2045c9133c4f8cd6d833b4ed0bf37378d2 -p:CommitRef=tag/v1.0.0-alpha-1 -o publish
+          dotnet publish Kitestrap/Kitestrap.csproj -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:CommitHash=$env:GITHUB_SHA -p:CommitRef=tag/v1.0.0-alpha-1 -o publish
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           Move-Item publish/Kitestrap.exe publish/Kitestrap-v1.0.0-alpha-1-win-x64.exe
           Get-FileHash publish/Kitestrap-v1.0.0-alpha-1-win-x64.exe -Algorithm SHA256

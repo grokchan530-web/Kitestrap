@@ -6,7 +6,6 @@ using System.Collections.ObjectModel;
 using Wpf.Ui.Mvvm.Contracts;
 
 using Kitestrap.UI.Elements.Dialogs;
-using Newtonsoft.Json.Linq;
 using System.Xml.Linq;
 
 namespace Kitestrap.UI.Elements.Settings.Pages
