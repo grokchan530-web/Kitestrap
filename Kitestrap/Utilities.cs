@@ -1,5 +1,6 @@
 ﻿using Kitestrap.AppData;
 using System.ComponentModel;
+using NuGet.Versioning;
 
 namespace Kitestrap
 {
@@ -30,49 +31,21 @@ namespace Kitestrap
             }
         }
 
-        public static Version GetVersionFromString(string version)
+        private static NuGetVersion GetReleaseVersion(string version)
         {
             if (version.StartsWith('v'))
                 version = version[1..];
 
-            int idx = version.IndexOf('+'); // commit info
-            if (idx != -1)
-                version = version[..idx];
-
-            return new Version(version);
+            // Release tags use alpha-N. Compare the sequence as a numeric SemVer identifier.
+            version = Regex.Replace(version, @"-alpha-([0-9]+)(?=\+|$)", "-alpha.$1");
+            return NuGetVersion.Parse(version);
         }
 
-        /// <summary>
-        /// 
-        /// </summary>
-        /// <param name="versionStr1"></param>
-        /// <param name="versionStr2"></param>
-        /// <returns>
-        /// Result of System.Version.CompareTo <br />
-        /// -1: version1 &lt; version2 <br />
-        ///  0: version1 == version2 <br />
-        ///  1: version1 &gt; version2
-        /// </returns>
         public static VersionComparison CompareVersions(string versionStr1, string versionStr2)
         {
-            try
-            {
-                var version1 = GetVersionFromString(versionStr1);
-                var version2 = GetVersionFromString(versionStr2);
-
-                return (VersionComparison)version1.CompareTo(version2);
-            }
-            catch (Exception)
-            {
-                // temporary diagnostic log for the issue described here:
-
-                // the problem is that this happens only on upgrade, so my only hope of catching this is bug reports following the next release
-
-                App.Logger.WriteLine("Utilities::CompareVersions", "An exception occurred when comparing versions");
-                App.Logger.WriteLine("Utilities::CompareVersions", $"versionStr1={versionStr1} versionStr2={versionStr2}");
-
-                throw;
-            }
+            int comparison = VersionComparer.VersionRelease.Compare(
+                GetReleaseVersion(versionStr1), GetReleaseVersion(versionStr2));
+            return (VersionComparison)Math.Sign(comparison);
         }
 
         /// <summary>

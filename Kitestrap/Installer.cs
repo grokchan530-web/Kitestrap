@@ -441,9 +441,9 @@ namespace Kitestrap
                 uninstallKey.SetValueSafe("Publisher", App.ProjectOwner);
             }
 
-            // update migrations
-
-            if (existingVer is not null)
+            // The inherited migrations apply to upgrade paths from upstream 2.x builds.
+            if (existingVer is not null &&
+                Utilities.CompareVersions(existingVer, "2.0.0") != VersionComparison.LessThan)
             {
                 if (Utilities.CompareVersions(existingVer, "2.2.0") == VersionComparison.LessThan)
                 {
