@@ -1,6 +1,7 @@
 ﻿using Kitestrap.AppData;
 using System.ComponentModel;
-using NuGet.Versioning;
+using NuGetVersion = NuGet.Versioning.NuGetVersion;
+using VersionComparer = NuGet.Versioning.VersionComparer;
 
 namespace Kitestrap
 {
