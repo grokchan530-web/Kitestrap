@@ -157,7 +157,7 @@
   <data name="Bootstrapper.Status.Upgrading" xml:space="preserve">
     <value>Mag-uupgrade ng {product}...</value>
   </data>
-  <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
+  <data name="Bootstrapper.Status.UpgradingKitestrap" xml:space="preserve">
     <value>Kinukuha ang latest Kitestrap...</value>
   </data>
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
@@ -914,7 +914,7 @@ Kitestrap was installed at "{1}".</value>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
     <value>Tingnan muna ang [Kitestrap Wiki]({0}) upang makita kung ang problemang ito ay na-address na at kung may fix.
 
-Kapag hindi, paki-report ng exception na ito sa mga nag-ma-maintain ng fork na ito. Huwag mo i-re-report ito sa Corestraps's GitHub issues, dahil ito ay isang unofficial build.</value>
+Kapag hindi, paki-report ng exception na ito sa mga nag-ma-maintain ng fork na ito. Huwag mo i-re-report ito sa Kitestraps's GitHub issues, dahil ito ay isang unofficial build.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Installer.Install.Shortcuts.Description" xml:space="preserve">
@@ -1059,13 +1059,13 @@ Pakialisin mismo ang Kitestrap.exe sa install location o subukan mong i-restart 
   <data name="About.Supporters.OneOff" xml:space="preserve">
     <value>Isang beses</value>
   </data>
-  <data name="Menu.Bloxstrap.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Description" xml:space="preserve">
     <value>I-configure ang mga option na nanuugnay sa pag-uugali ng Kitestrap mismo.</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Title" xml:space="preserve">
     <value>I-enable ang pag-send ng analitiko</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Description" xml:space="preserve">
     <value>Ito ay anonima lang at walang masama, promise. Para sa insight na anong kinokolekta namin at bakit, tignan mo ang aming [privacy policy]({0}).</value>
   </data>
   <data name="Common.Analytics" xml:space="preserve">
@@ -1117,19 +1117,19 @@ Isarado muna ang kahit anong application na maaaring gamitin ang mga file ng Rob
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>I-export</value>
-    <comment>Currently used under the "Corestrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Kitestrap" settings tab for the button to export diagnostic data</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Title" xml:space="preserve">
     <value>I-export ang diagnostic data</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Description" xml:space="preserve">
     <value>I-gather ang impormasyon na pwedeng I-upload online para ma-troubleshoot ang iyong nararanasan na problema.</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportConfig" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportConfig" xml:space="preserve">
     <value>Kitestrap configuration</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportLogs" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportLogs" xml:space="preserve">
     <value>Lahat ng Kitestrap logs</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
@@ -1313,7 +1313,7 @@ Isarado muna ang kahit anong application na maaaring gamitin ang mga file ng Rob
   </data>
   <data name="CustomTheme.Errors.SetupFailed" xml:space="preserve">
     <value>Nabigo I-setup ang custom bootstrapper: {0}. Defaulting sa {1}.</value>
-    <comment>{0} is the error reason, {1} is the theme name (e.g. Corestrap (Classic))</comment>
+    <comment>{0} is the error reason, {1} is the theme name (e.g. Kitestrap (Classic))</comment>
   </data>
   <data name="Menu.Appearance.CustomThemes.NoneSelected" xml:space="preserve">
     <value>Walang custom theme napili.</value>

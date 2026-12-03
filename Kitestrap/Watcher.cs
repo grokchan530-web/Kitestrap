@@ -1,8 +1,8 @@
-﻿using Bloxstrap.AppData;
-using Bloxstrap.Integrations;
-using Bloxstrap.Models;
+﻿using Kitestrap.AppData;
+using Kitestrap.Integrations;
+using Kitestrap.Models;
 
-namespace Bloxstrap
+namespace Kitestrap
 {
     public class Watcher : IDisposable
     {

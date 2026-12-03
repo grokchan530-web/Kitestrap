@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap.Models.Persistable
+﻿namespace Kitestrap.Models.Persistable
 {
     public class WindowState
     {

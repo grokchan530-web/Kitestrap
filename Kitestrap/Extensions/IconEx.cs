@@ -3,7 +3,7 @@ using System.IO;
 using System.Windows.Media.Imaging;
 using System.Windows.Media;
 
-namespace Bloxstrap.Extensions
+namespace Kitestrap.Extensions
 {
     public static class IconEx
     {
@@ -25,7 +25,7 @@ namespace Bloxstrap.Extensions
                 {
                     App.Logger.WriteException("IconEx::GetImageSource", ex);
                     Frontend.ShowMessageBox(string.Format(Strings.Dialog_IconLoadFailed, ex.Message));
-                    return BootstrapperIcon.IconBloxstrap.GetIcon().GetImageSource(false);
+                    return BootstrapperIcon.IconKitestrap.GetIcon().GetImageSource(false);
                 }
             }
             else

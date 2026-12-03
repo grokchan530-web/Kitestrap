@@ -1,9 +1,9 @@
 ﻿using System.Windows.Input;
 using CommunityToolkit.Mvvm.Input;
 
-using Bloxstrap.Resources;
+using Kitestrap.Resources;
 
-namespace Bloxstrap.UI.ViewModels.Dialogs
+namespace Kitestrap.UI.ViewModels.Dialogs
 {
     public class UninstallerViewModel
     {

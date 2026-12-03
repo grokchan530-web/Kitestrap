@@ -1,6 +1,6 @@
-﻿using Bloxstrap.Models.SettingTasks.Base;
+﻿using Kitestrap.Models.SettingTasks.Base;
 
-namespace Bloxstrap.Models.SettingTasks
+namespace Kitestrap.Models.SettingTasks
 {
     public class FontModPresetTask : StringBaseTask
     {

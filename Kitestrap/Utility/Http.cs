@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap.Utility
+﻿namespace Kitestrap.Utility
 {
     internal static class Http
     {

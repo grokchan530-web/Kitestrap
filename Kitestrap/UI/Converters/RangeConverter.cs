@@ -1,6 +1,6 @@
 ﻿using System.Windows.Data;
 
-namespace Bloxstrap.UI.Converters
+namespace Kitestrap.UI.Converters
 {
     internal class RangeConverter : IValueConverter
     {

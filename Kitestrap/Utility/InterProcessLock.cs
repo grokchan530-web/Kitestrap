@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Bloxstrap.Utility
+namespace Kitestrap.Utility
 {
     public class InterProcessLock : IDisposable
     {

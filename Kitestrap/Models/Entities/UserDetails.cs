@@ -1,6 +1,6 @@
-﻿using Bloxstrap.Models.RobloxApi;
+﻿using Kitestrap.Models.RobloxApi;
 
-namespace Bloxstrap.Models.Entities
+namespace Kitestrap.Models.Entities
 {
     public class UserDetails
     {

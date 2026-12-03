@@ -3,10 +3,10 @@
 using Windows.Win32;
 using Windows.Win32.Foundation;
 
-using Bloxstrap.UI.Elements.Dialogs;
-using Bloxstrap.Enums;
+using Kitestrap.UI.Elements.Dialogs;
+using Kitestrap.Enums;
 
-namespace Bloxstrap
+namespace Kitestrap
 {
     public static class LaunchHandler
     {

@@ -1,6 +1,6 @@
 ﻿using System.Windows;
 
-namespace Bloxstrap
+namespace Kitestrap
 {
     internal static class Locale
     {

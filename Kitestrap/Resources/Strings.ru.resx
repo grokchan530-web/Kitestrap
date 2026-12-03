@@ -157,7 +157,7 @@
   <data name="Bootstrapper.Status.Upgrading" xml:space="preserve">
     <value>Обновляем {product}...</value>
   </data>
-  <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
+  <data name="Bootstrapper.Status.UpgradingKitestrap" xml:space="preserve">
     <value>Получаем последнюю версию Kitestrap...</value>
   </data>
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
@@ -1060,13 +1060,13 @@ Kitestrap был установлен в "{1}".</value>
   <data name="About.Supporters.OneOff" xml:space="preserve">
     <value>Одноразовые донатеры</value>
   </data>
-  <data name="Menu.Bloxstrap.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Description" xml:space="preserve">
     <value>Настройка параметров, связанных с поведением Kitestrap.</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Title" xml:space="preserve">
     <value>Включить отправку аналитики</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Description" xml:space="preserve">
     <value>Это анонимно и ничего плохого, обещаем. О том, что мы собираем и зачем, читайте в нашей [политике конфиденциальности]({0}).</value>
   </data>
   <data name="Common.Analytics" xml:space="preserve">
@@ -1118,19 +1118,19 @@ Kitestrap был установлен в "{1}".</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Экспортировать</value>
-    <comment>Currently used under the "Corestrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Kitestrap" settings tab for the button to export diagnostic data</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Title" xml:space="preserve">
     <value>Экспортировать диагностические данные</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Description" xml:space="preserve">
     <value>Собрать информацию, которую можно загрузить онлайн для диагностики проблемы.</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportConfig" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportConfig" xml:space="preserve">
     <value>Конфигурация Kitestrap</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportLogs" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportLogs" xml:space="preserve">
     <value>Все логи Kitestrap</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
@@ -1315,7 +1315,7 @@ Kitestrap был установлен в "{1}".</value>
   <data name="CustomTheme.Errors.SetupFailed" xml:space="preserve">
     <value>Не удалось установить пользовательскую тему лаунчера: {0}.
 Возвращаемся к {1}.</value>
-    <comment>{0} is the error reason, {1} is the theme name (e.g. Corestrap (Classic))</comment>
+    <comment>{0} is the error reason, {1} is the theme name (e.g. Kitestrap (Classic))</comment>
   </data>
   <data name="Menu.Appearance.CustomThemes.NoneSelected" xml:space="preserve">
     <value>Пользовательская тема не выбрана.</value>

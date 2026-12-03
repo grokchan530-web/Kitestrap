@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap.AppData
+﻿namespace Kitestrap.AppData
 {
     public class RobloxStudioData : CommonAppData, IAppData
     {

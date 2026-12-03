@@ -157,7 +157,7 @@
   <data name="Bootstrapper.Status.Upgrading" xml:space="preserve">
     <value>Aktualizowanie {product}...</value>
   </data>
-  <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
+  <data name="Bootstrapper.Status.UpgradingKitestrap" xml:space="preserve">
     <value>Pobieranie najnowszej wersji Kitestrap...</value>
   </data>
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
@@ -289,7 +289,7 @@ Kliknij, aby dowiedzieć się więcej</value>
     <value>Wystąpił błąd</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Ten problem mógł już być rozwiązany w [Wiki Corestrapa]({0}).
+    <value>Ten problem mógł już być rozwiązany w [Wiki Kitestrapa]({0}).
 
 Jeżeli nie, zgłoś ten błąd poprzez [GitHub]({1}) wraz z zawartym plikiem dziennika.</value>
   </data>
@@ -651,7 +651,7 @@ Wybranie opcji „Nie” spowoduje zignorowanie tego ostrzeżenia i kontynuowani
     <value>Nie wychodź do aplikacji pulpitowej</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Pozwala Corestrapowi wykryć, w jaką grę na Roblox grasz. Niektóre funkcje mogą tego wymagać.</value>
+    <value>Pozwala Kitestrapowi wykryć, w jaką grę na Roblox grasz. Niektóre funkcje mogą tego wymagać.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Włącz śledzenie aktywności</value>
@@ -757,7 +757,7 @@ Wybranie opcji „Nie” spowoduje zignorowanie tego ostrzeżenia i kontynuowani
     <value>Renderowanie i grafika</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Zezwól Corestrapowi na zarządzanie Fast Flagami</value>
+    <value>Zezwól Kitestrapowi na zarządzanie Fast Flagami</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Wyłączenie tego uniemożliwi zastosowanie jakichkolwiek ustawień skonfigurowanych tutaj do Roblox.</value>
@@ -892,7 +892,7 @@ Co chciałbyś zrobić teraz?</value>
     <value>Odinstaluj Kitestrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Odinstalowanie usunie Corestrapa z twojego systemu i automatycznie skonfiguruje domyślny launcher Roblox, jeżeli ten jest zainstalowany.
+    <value>Odinstalowanie usunie Kitestrapa z twojego systemu i automatycznie skonfiguruje domyślny launcher Roblox, jeżeli ten jest zainstalowany.
 
 Proces odinstalowywania może zostawić trochę rzeczy po sobie, więc będziesz musiał ręcznie wyczyścić pozostałości, jakie zostawił Kitestrap w miejscu jego instalacji.
 
@@ -916,7 +916,7 @@ Kitestrap został zainstalowany na "{1}".</value>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
     <value>Sprawdź najpierw [Kitestrap Wiki]({0}), aby się dowiedzieć, czy ten problem nie był już poprzednio rozwiązany.
 
-Jeżeli nie, wtedy zgłoś ten błąd to twórców tego forka. Podkreślamy, aby nie zgłaszać tego błędu na oficjalnego GitHuba Corestrapa, ponieważ jest to jego nieoficjalna wersja.</value>
+Jeżeli nie, wtedy zgłoś ten błąd to twórców tego forka. Podkreślamy, aby nie zgłaszać tego błędu na oficjalnego GitHuba Kitestrapa, ponieważ jest to jego nieoficjalna wersja.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Installer.Install.Shortcuts.Description" xml:space="preserve">
@@ -973,7 +973,7 @@ Czy jesteś pewien, że chcesz kontynuować?</value>
   <data name="Dialog.PlayerError.FailedLaunch" xml:space="preserve">
     <value>Nie udało się uruchomić Roblox.
 
-To może być problem z Corestrapem. Aby się dowiedzieć, sprawdź [tę stronę pomocy]({0}).</value>
+To może być problem z Kitestrapem. Aby się dowiedzieć, sprawdź [tę stronę pomocy]({0}).</value>
   </data>
   <data name="Common.NetworkError" xml:space="preserve">
     <value>Nie można załadować danych z powodu błędu sieciowego.</value>
@@ -1062,13 +1062,13 @@ Prosimy ręcznie usunąć Kitestrap.exe z folderu instalacji lub spróbować pon
   <data name="About.Supporters.OneOff" xml:space="preserve">
     <value>Jednorazowo</value>
   </data>
-  <data name="Menu.Bloxstrap.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Description" xml:space="preserve">
     <value>Skonfiguruj ustawienia związane z zachowaniem Kitestrap.</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Title" xml:space="preserve">
     <value>Włącz anonimowe wysyłanie danych analitycznych</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Description" xml:space="preserve">
     <value>Jest to anonimowe i w pełni bezpieczne, obiecujemy! Jest to nawet do sprawdzenia w naszym kodzie źródłowym. By poznać, jakie dane zbieramy i dlaczego, zobacz naszą [politykę prywatności]({0}).</value>
   </data>
   <data name="Common.Analytics" xml:space="preserve">
@@ -1120,19 +1120,19 @@ Prosimy zamknąć wszystkie aplikacje, które mogą używać plików Roblox i ur
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Eksportuj</value>
-    <comment>Currently used under the "Corestrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Kitestrap" settings tab for the button to export diagnostic data</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Title" xml:space="preserve">
     <value>Eksportuj dane diagnostyczne</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Description" xml:space="preserve">
     <value>Zbierz informacje, które można przesłać online, aby rozwiązać problem, który masz.</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportConfig" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportConfig" xml:space="preserve">
     <value>Konfiguracja Kitestrap</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportLogs" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportLogs" xml:space="preserve">
     <value>Wszystkie wpisy Kitestrap</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
@@ -1317,7 +1317,7 @@ Prosimy zamknąć wszystkie aplikacje, które mogą używać plików Roblox i ur
   <data name="CustomTheme.Errors.SetupFailed" xml:space="preserve">
     <value>Nie udało się załadować niestandardowego bootstrappera: {0}.
 Ustawiono domyślnie do {1}.</value>
-    <comment>{0} is the error reason, {1} is the theme name (e.g. Corestrap (Classic))</comment>
+    <comment>{0} is the error reason, {1} is the theme name (e.g. Kitestrap (Classic))</comment>
   </data>
   <data name="Menu.Appearance.CustomThemes.NoneSelected" xml:space="preserve">
     <value>Nie wybrano niestandardowego motywu.</value>

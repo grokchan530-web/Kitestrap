@@ -11,11 +11,11 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
-using Bloxstrap.UI.ViewModels.Dialogs;
-using Bloxstrap.UI.ViewModels.Installer;
+using Kitestrap.UI.ViewModels.Dialogs;
+using Kitestrap.UI.ViewModels.Installer;
 using Wpf.Ui.Mvvm.Interfaces;
 
-namespace Bloxstrap.UI.Elements.Dialogs
+namespace Kitestrap.UI.Elements.Dialogs
 {
     /// <summary>
     /// Interaction logic for UninstallerDialog.xaml

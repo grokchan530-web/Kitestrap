@@ -6,7 +6,7 @@ using System.Windows.Threading;
 
 using Microsoft.Win32;
 
-namespace Bloxstrap
+namespace Kitestrap
 {
     /// <summary>
     /// Interaction logic for App.xaml

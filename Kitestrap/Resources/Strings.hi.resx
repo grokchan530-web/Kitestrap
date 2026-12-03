@@ -157,7 +157,7 @@
   <data name="Bootstrapper.Status.Upgrading" xml:space="preserve">
     <value>{product} upgrade ho raha hai...</value>
   </data>
-  <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
+  <data name="Bootstrapper.Status.UpgradingKitestrap" xml:space="preserve">
     <value>Naya Kitestrap version download kar rahe he....</value>
   </data>
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
@@ -1063,13 +1063,13 @@ Kripya Kitestrap.exe ko manually install location se delete karein ya apne syste
   <data name="About.Supporters.OneOff" xml:space="preserve">
     <value>Ek baar</value>
   </data>
-  <data name="Menu.Bloxstrap.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Description" xml:space="preserve">
     <value>Kitestrap ke apne behaviour se judi options ko configure karein.</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Title" xml:space="preserve">
     <value>Analytics bhejne ko enable karein</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Description" xml:space="preserve">
     <value>Yeh process anonymous aur nuksan-free hai. Hum jo data collect karte hain aur uske peeche ke karan ke liye, kripya humari [privacy policy]({0}) dekhein.</value>
   </data>
   <data name="Common.Analytics" xml:space="preserve">
@@ -1121,19 +1121,19 @@ Kripya un anuprayogon ko band karein jo ho sakta hai ki Roblox ki faaylen ka upy
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Niryat</value>
-    <comment>Currently used under the "Corestrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Kitestrap" settings tab for the button to export diagnostic data</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Title" xml:space="preserve">
     <value>Diagnostic data niryat</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Description" xml:space="preserve">
     <value>Woh jankari ikattha karein jo aapke samasya ko suljhane ke liye online upload ki ja sakti hai.</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportConfig" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportConfig" xml:space="preserve">
     <value>Kitestrap configuration</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportLogs" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportLogs" xml:space="preserve">
     <value>Sabhi Kitestrap logs</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
@@ -1319,7 +1319,7 @@ Kripya un anuprayogon ko band karein jo ho sakta hai ki Roblox ki faaylen ka upy
   <data name="CustomTheme.Errors.SetupFailed" xml:space="preserve">
     <value>Custom bootstrapper setup karne mein fail ho gaya: {0}.
 Default {1} par ja raha hai.</value>
-    <comment>{0} is the error reason, {1} is the theme name (e.g. Corestrap (Classic))</comment>
+    <comment>{0} is the error reason, {1} is the theme name (e.g. Kitestrap (Classic))</comment>
   </data>
   <data name="Menu.Appearance.CustomThemes.NoneSelected" xml:space="preserve">
     <value>Koi custom theme select nahi kiya gaya.</value>

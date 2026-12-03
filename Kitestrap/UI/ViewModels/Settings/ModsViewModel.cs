@@ -9,10 +9,10 @@ using Windows.Win32.Foundation;
 
 using CommunityToolkit.Mvvm.Input;
 
-using Bloxstrap.Models.SettingTasks;
-using Bloxstrap.AppData;
+using Kitestrap.Models.SettingTasks;
+using Kitestrap.AppData;
 
-namespace Bloxstrap.UI.ViewModels.Settings
+namespace Kitestrap.UI.ViewModels.Settings
 {
     public class ModsViewModel : NotifyPropertyChangedViewModel
     {

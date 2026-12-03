@@ -1,5 +1,5 @@
-﻿using Bloxstrap.UI.ViewModels.Dialogs;
-using Bloxstrap.UI.ViewModels.Installer;
+﻿using Kitestrap.UI.ViewModels.Dialogs;
+using Kitestrap.UI.ViewModels.Installer;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -15,7 +15,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using Wpf.Ui.Mvvm.Interfaces;
 
-namespace Bloxstrap.UI.Elements.Dialogs
+namespace Kitestrap.UI.Elements.Dialogs
 {
     /// <summary>
     /// Interaction logic for LaunchMenuDialog.xaml

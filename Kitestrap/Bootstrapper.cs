@@ -19,13 +19,13 @@ using System.Windows.Shell;
 
 using Microsoft.Win32;
 
-using Bloxstrap.AppData;
-using Bloxstrap.RobloxInterfaces;
-using Bloxstrap.UI.Elements.Bootstrapper.Base;
+using Kitestrap.AppData;
+using Kitestrap.RobloxInterfaces;
+using Kitestrap.UI.Elements.Bootstrapper.Base;
 
 using ICSharpCode.SharpZipLib.Zip;
 
-namespace Bloxstrap
+namespace Kitestrap
 {
     public class Bootstrapper
     {
@@ -797,7 +797,7 @@ namespace Bloxstrap
             string version = App.Version;
 #endif
 
-            SetStatus(Strings.Bootstrapper_Status_UpgradingBloxstrap);
+            SetStatus(Strings.Bootstrapper_Status_UpgradingKitestrap);
 
             try
             {

@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap
+﻿namespace Kitestrap
 {
     internal class HttpClientLoggingHandler : MessageProcessingHandler
     {

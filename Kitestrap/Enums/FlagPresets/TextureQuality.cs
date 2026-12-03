@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap.Enums.FlagPresets
+﻿namespace Kitestrap.Enums.FlagPresets
 {
     public enum TextureQuality
     {

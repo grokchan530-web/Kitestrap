@@ -159,7 +159,7 @@
   <data name="Bootstrapper.Status.Upgrading" xml:space="preserve">
     <value>正在更新 {product}...</value>
   </data>
-  <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
+  <data name="Bootstrapper.Status.UpgradingKitestrap" xml:space="preserve">
     <value>正在获取最新版本的 Kitestrap...</value>
   </data>
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
@@ -1111,13 +1111,13 @@ Kitestrap 的安装根目录为「{1}」。</value>
   <data name="About.Supporters.OneOff" xml:space="preserve">
     <value>单次捐赠者</value>
   </data>
-  <data name="Menu.Bloxstrap.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Description" xml:space="preserve">
     <value>您可以在此处配置 Kitestrap 本身行为相关的选项。</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Title" xml:space="preserve">
     <value>允许发送分析数据</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Description" xml:space="preserve">
     <value>Kitestrap 承诺所有收集的数据都是匿名无害的。若要了解我们为什么而收集；请参阅我们的 [隐私政策]({0})。</value>
   </data>
   <data name="Common.Analytics" xml:space="preserve">
@@ -1174,19 +1174,19 @@ Kitestrap 的安装根目录为「{1}」。</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>导出</value>
-    <comment>Currently used under the "Corestrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Kitestrap" settings tab for the button to export diagnostic data</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Title" xml:space="preserve">
     <value>导出诊断数据</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Description" xml:space="preserve">
     <value>此功能将会收集可上传至网络的信息，以便排查您当前遇到的问题。</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportConfig" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportConfig" xml:space="preserve">
     <value>Kitestrap 设置</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportLogs" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportLogs" xml:space="preserve">
     <value>所有 Kitestrap 日志</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
@@ -1371,7 +1371,7 @@ Kitestrap 的安装根目录为「{1}」。</value>
   <data name="CustomTheme.Errors.SetupFailed" xml:space="preserve">
     <value>无法设置自定义启动器：{0}.
 正在回退至 {1}。</value>
-    <comment>{0} is the error reason, {1} is the theme name (e.g. Corestrap (Classic))</comment>
+    <comment>{0} is the error reason, {1} is the theme name (e.g. Kitestrap (Classic))</comment>
   </data>
   <data name="Menu.Appearance.CustomThemes.NoneSelected" xml:space="preserve">
     <value>未选择自定义主题。</value>
@@ -1416,7 +1416,7 @@ Kitestrap 的安装根目录为「{1}」。</value>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>正在关闭 {product}</value>
   </data>
-  <data name="LaunchMenu.BloxstrapWiki" xml:space="preserve">
+  <data name="LaunchMenu.KitestrapWiki" xml:space="preserve">
     <value>Kitestrap Wiki</value>
   </data>
   <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">

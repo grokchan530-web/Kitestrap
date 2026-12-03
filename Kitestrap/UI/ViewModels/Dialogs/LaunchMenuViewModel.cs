@@ -1,9 +1,9 @@
 ﻿using System.Windows.Input;
 using CommunityToolkit.Mvvm.Input;
 
-using Bloxstrap.UI.Elements.About;
+using Kitestrap.UI.Elements.About;
 
-namespace Bloxstrap.UI.ViewModels.Installer
+namespace Kitestrap.UI.ViewModels.Installer
 {
     internal class LaunchMenuViewModel : NotifyPropertyChangedViewModel
     {

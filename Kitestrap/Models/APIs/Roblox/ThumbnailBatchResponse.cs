@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap.Models.APIs.Roblox
+﻿namespace Kitestrap.Models.APIs.Roblox
 {
     internal class ThumbnailBatchResponse
     {

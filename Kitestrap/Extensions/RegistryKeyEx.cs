@@ -1,6 +1,6 @@
 ﻿using Microsoft.Win32;
 
-namespace Bloxstrap.Extensions
+namespace Kitestrap.Extensions
 {
     public static class RegistryKeyEx
     {

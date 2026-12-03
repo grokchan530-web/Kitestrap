@@ -1,7 +1,7 @@
 ﻿using System.Windows.Input;
 using CommunityToolkit.Mvvm.Input;
 
-namespace Bloxstrap.UI.ViewModels
+namespace Kitestrap.UI.ViewModels
 {
     public static class GlobalViewModel
     {

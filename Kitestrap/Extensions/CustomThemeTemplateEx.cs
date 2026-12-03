@@ -1,6 +1,6 @@
 ﻿using System.Text;
 
-namespace Bloxstrap.Extensions
+namespace Kitestrap.Extensions
 {
     static class CustomThemeTemplateEx
     {

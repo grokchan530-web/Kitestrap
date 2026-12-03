@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap.Models.SettingTasks.Base
+﻿namespace Kitestrap.Models.SettingTasks.Base
 {
     public abstract class EnumBaseTask<T> : BaseTask where T : struct, Enum
     {

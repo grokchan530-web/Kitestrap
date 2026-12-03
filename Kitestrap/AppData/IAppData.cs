@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap.AppData
+﻿namespace Kitestrap.AppData
 {
     internal interface IAppData
     {

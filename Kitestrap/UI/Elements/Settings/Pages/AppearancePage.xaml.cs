@@ -1,8 +1,8 @@
-﻿using Bloxstrap.UI.ViewModels.Settings;
+﻿using Kitestrap.UI.ViewModels.Settings;
 
 using System.Windows.Controls;
 
-namespace Bloxstrap.UI.Elements.Settings.Pages
+namespace Kitestrap.UI.Elements.Settings.Pages
 {
     /// <summary>
     /// Interaction logic for AppearancePage.xaml

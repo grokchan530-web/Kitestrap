@@ -11,9 +11,9 @@ using System.Xml.Linq;
 
 using Wpf.Ui.Markup;
 
-using Bloxstrap.UI.Elements.Controls;
+using Kitestrap.UI.Elements.Controls;
 
-namespace Bloxstrap.UI.Elements.Bootstrapper
+namespace Kitestrap.UI.Elements.Bootstrapper
 {
     public partial class CustomDialog
     {
@@ -361,7 +361,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                 uiElement.FontFamily = new System.Windows.Media.FontFamily(fontFamily);
         }
 
-        private static UIElement HandleXmlElement_BloxstrapCustomBootstrapper(CustomDialog dialog, XElement xmlElement)
+        private static UIElement HandleXmlElement_KitestrapCustomBootstrapper(CustomDialog dialog, XElement xmlElement)
         {
             xmlElement.SetAttributeValue("Visibility", "Collapsed"); // don't show the bootstrapper yet!!!
             xmlElement.SetAttributeValue("IsEnabled", "True");
@@ -414,9 +414,9 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             return new DummyFrameworkElement();
         }
 
-        private static UIElement HandleXmlElement_BloxstrapCustomBootstrapper_Fake(CustomDialog dialog, XElement xmlElement)
+        private static UIElement HandleXmlElement_KitestrapCustomBootstrapper_Fake(CustomDialog dialog, XElement xmlElement)
         {
-            // this only exists to error out the theme if someone tries to use two BloxstrapCustomBootstrappers
+            // this only exists to error out the theme if someone tries to use two KitestrapCustomBootstrappers
             throw new CustomThemeException("CustomTheme.Errors.ElementInvalidChild", xmlElement.Parent!.Name, xmlElement.Name);
         }
 

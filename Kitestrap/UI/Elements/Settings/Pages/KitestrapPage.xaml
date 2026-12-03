@@ -1,13 +1,13 @@
-﻿<ui:UiPage x:Class="Bloxstrap.UI.Elements.Settings.Pages.KitestrapPage"
+﻿<ui:UiPage x:Class="Kitestrap.UI.Elements.Settings.Pages.KitestrapPage"
       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
-      xmlns:local="clr-namespace:Bloxstrap.UI.Elements.Settings.Pages"
-      xmlns:controls="clr-namespace:Bloxstrap.UI.Elements.Controls"
-      xmlns:models="clr-namespace:Bloxstrap.UI.ViewModels.Settings"
-      xmlns:resources="clr-namespace:Bloxstrap.Resources"
+      xmlns:local="clr-namespace:Kitestrap.UI.Elements.Settings.Pages"
+      xmlns:controls="clr-namespace:Kitestrap.UI.Elements.Controls"
+      xmlns:models="clr-namespace:Kitestrap.UI.ViewModels.Settings"
+      xmlns:resources="clr-namespace:Kitestrap.Resources"
       d:DataContext="{d:DesignInstance Type=models:KitestrapViewModel}"
       mc:Ignorable="d" 
       d:DesignHeight="600" d:DesignWidth="800"
@@ -15,7 +15,7 @@
       Scrollable="True">
 
     <StackPanel Margin="0,0,14,14">
-        <TextBlock Margin="0,0,0,8" Text="{x:Static resources:Strings.Menu_Bloxstrap_Description}" FontSize="14" Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
+        <TextBlock Margin="0,0,0,8" Text="{x:Static resources:Strings.Menu_Kitestrap_Description}" FontSize="14" Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
 
         <controls:OptionControl 
             Header="{x:Static resources:Strings.Menu_Behaviour_AutoUpdate_Title}"
@@ -31,8 +31,8 @@
                         <ColumnDefinition Width="Auto" />
                     </Grid.ColumnDefinitions>
                     <StackPanel Grid.Column="0">
-                        <TextBlock FontSize="14" Text="{x:Static resources:Strings.Menu_Bloxstrap_ExportData_Title}" />
-                        <TextBlock FontSize="12" Text="{x:Static resources:Strings.Menu_Bloxstrap_ExportData_Description}" Foreground="{DynamicResource TextFillColorTertiaryBrush}" TextWrapping="Wrap" />
+                        <TextBlock FontSize="14" Text="{x:Static resources:Strings.Menu_Kitestrap_ExportData_Title}" />
+                        <TextBlock FontSize="12" Text="{x:Static resources:Strings.Menu_Kitestrap_ExportData_Description}" Foreground="{DynamicResource TextFillColorTertiaryBrush}" TextWrapping="Wrap" />
                     </StackPanel>
                     <ui:Button Grid.Column="1" MinWidth="100" Margin="0,0,16,0" Icon="CopySelect20" Content="{x:Static resources:Strings.Common_Export}" Command="{Binding ExportDataCommand}">
                         <ui:Button.Style>
@@ -57,8 +57,8 @@
                     <ColumnDefinition Width="*" />
                     <ColumnDefinition Width="*" />
                 </Grid.ColumnDefinitions>
-                <CheckBox Grid.Column="0" Name="ShouldExportConfig" Content="{x:Static resources:Strings.Menu_Bloxstrap_ExportData_ExportConfig}" IsChecked="{Binding ShouldExportConfig}" />
-                <CheckBox Grid.Column="1" Name="ShouldExportLogs" Content="{x:Static resources:Strings.Menu_Bloxstrap_ExportData_ExportLogs}" IsChecked="{Binding ShouldExportLogs}" />
+                <CheckBox Grid.Column="0" Name="ShouldExportConfig" Content="{x:Static resources:Strings.Menu_Kitestrap_ExportData_ExportConfig}" IsChecked="{Binding ShouldExportConfig}" />
+                <CheckBox Grid.Column="1" Name="ShouldExportLogs" Content="{x:Static resources:Strings.Menu_Kitestrap_ExportData_ExportLogs}" IsChecked="{Binding ShouldExportLogs}" />
             </Grid>
         </ui:CardExpander>
     </StackPanel>

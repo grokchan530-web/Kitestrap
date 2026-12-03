@@ -157,7 +157,7 @@
   <data name="Bootstrapper.Status.Upgrading" xml:space="preserve">
     <value>Ažuriranje {product}...</value>
   </data>
-  <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
+  <data name="Bootstrapper.Status.UpgradingKitestrap" xml:space="preserve">
     <value>Dobivanje najnovijeg Kitestrap-a...</value>
   </data>
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
@@ -175,7 +175,7 @@
     <value>Kitestrap je uspješno deinstaliran</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox je trenutno pokrenut, ali mora biti zatvoren prije deinstaliranja Corestrapa. Želite li zatvoriti Roblox?</value>
+    <value>Roblox je trenutno pokrenut, ali mora biti zatvoren prije deinstaliranja Kitestrapa. Želite li zatvoriti Roblox?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox zahtijeva korištenje Windows Media Foundation komponenti. Izgleda da vam nedostaju, vjerovatno zbog korištenja N izdanja Windows-a. Molimo vas instalirajte ih prvo, i onda pokrenite Roblox.</value>
@@ -367,7 +367,7 @@
     <value>Kod</value>
   </data>
   <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Ovo su ljudi koji su dali značajan doprinos Corestrapu, pomažući da postane ono što jest.</value>
+    <value>Ovo su ljudi koji su dali značajan doprinos Kitestrapu, pomažući da postane ono što jest.</value>
   </data>
   <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
     <value>Ideje za funkcionalnosti</value>
@@ -642,7 +642,7 @@ Odabirom 'Ne' će ignorisati ovo upozorenje i nastaviti instalaciju.</value>
     <value>Ne izlazi u Desktop aplikaciju</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Dozvoljava Corestrapu da detektira koju Roblox igru igrate. Određene funkcije mogu zahtijevati ovo.</value>
+    <value>Dozvoljava Kitestrapu da detektira koju Roblox igru igrate. Određene funkcije mogu zahtijevati ovo.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Uključi praćenje aktivnosti</value>
@@ -826,14 +826,14 @@ Odabirom 'Ne' će ignorisati ovo upozorenje i nastaviti instalaciju.</value>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
     <value>Hvala na preuzimanju Kitestrap-a.
 Jedina službena web stranica za preuzimanju Kitestrap su {0} i {1}, zato molimo vas da potvrdite da ste ju dobili od službenog izvora.
-Ovaj proces instalacije će biti brz i jednostavan, i moći ćete konfigurisati bilo koju Corestrapovu postavku nakon instalacije.</value>
+Ovaj proces instalacije će biti brz i jednostavan, i moći ćete konfigurisati bilo koju Kitestrapovu postavku nakon instalacije.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Welcome.NextToContinue" xml:space="preserve">
     <value>Molimo vas kliknite 'Naprijed' da nastavite.</value>
   </data>
   <data name="Installer.Welcome.UpdateNotice" xml:space="preserve">
-    <value>Pokušavate instalirati verziju {0} Corestrapa, ali najnovija verzija {1} je dostupna. Bi li ju željeli preuzeti?</value>
+    <value>Pokušavate instalirati verziju {0} Kitestrapa, ali najnovija verzija {1} je dostupna. Bi li ju željeli preuzeti?</value>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
     <value>Odaberi gdje ćete instalirati</value>
@@ -856,9 +856,9 @@ Ovaj proces instalacije će biti brz i jednostavan, i moći ćete konfigurisati 
   <data name="Installer.Completion.Text" xml:space="preserve">
     <value>Kitestrap je uspješno instaliran.
 
-Roblox još nije instaliran, to će se dogoditi kada ga prvi put pokrenete s Corestrapom. Međutim, prije nego što to učinite, možda ćete htjeti prvo konfigurisati Kitestrap postavke.
+Roblox još nije instaliran, to će se dogoditi kada ga prvi put pokrenete s Kitestrapom. Međutim, prije nego što to učinite, možda ćete htjeti prvo konfigurisati Kitestrap postavke.
 
-Također, izbjegavajte korištenje prečice "Roblox Player" za pokretanje Robloxa, jer se Kitestrap neće pokrenuti s Robloxom. Ako ne vidite Kitestrap prilikom pokretanja s web-mjesta, jednostavno pokrenite Roblox s Corestrapom jednom sa radne površine da biste to popravili.
+Također, izbjegavajte korištenje prečice "Roblox Player" za pokretanje Robloxa, jer se Kitestrap neće pokrenuti s Robloxom. Ako ne vidite Kitestrap prilikom pokretanja s web-mjesta, jednostavno pokrenite Roblox s Kitestrapom jednom sa radne površine da biste to popravili.
 
 šta biste željeli raditi?</value>
   </data>
@@ -926,7 +926,7 @@ Također, izbjegavajte korištenje prečice "Roblox Player" za pokretanje Roblox
     <value>Molimo pričekajte da se deinstalacija završi.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>O Corestrapu</value>
+    <value>O Kitestrapu</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Licence</value>
@@ -939,7 +939,7 @@ Također, izbjegavajte korištenje prečice "Roblox Player" za pokretanje Roblox
     <value>Imate nesačuvane promjene. Jeste li sigurni da želite zatvoriti bez spremanja?</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Verzija Corestrapa koju ste pokrenuli starija je od verzije koju ste trenutno instalirali.
+    <value>Verzija Kitestrapa koju ste pokrenuli starija je od verzije koju ste trenutno instalirali.
 Mogu se pojaviti problemi i vaše postavke mogu biti promijenjene. Preporučuje se ponovna instalacija.
 Jeste li sigurni da želite nastaviti?</value>
   </data>
@@ -1022,7 +1022,7 @@ Molimo ručno izbrišite Kitestrap.exe sa lokacije za instalaciju ili pokušajte
     <value>Omogućava vam da koristite Kitestrap asortiman Roblox ikona za svoje prečice. [Pogledajte kako.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Kitestrap ne može pisati u Windows Registry. Antivirus vjerovatno ometa i uzrokuje probleme. Molimo provjerite da ne postoji ništa što bi ograničilo rad Corestrapa.</value>
+    <value>Kitestrap ne može pisati u Windows Registry. Antivirus vjerovatno ometa i uzrokuje probleme. Molimo provjerite da ne postoji ništa što bi ograničilo rad Kitestrapa.</value>
   </data>
   <data name="About.Supporters.Monthly" xml:space="preserve">
     <value>Mjesečno</value>
@@ -1030,13 +1030,13 @@ Molimo ručno izbrišite Kitestrap.exe sa lokacije za instalaciju ili pokušajte
   <data name="About.Supporters.OneOff" xml:space="preserve">
     <value>Jednokratno</value>
   </data>
-  <data name="Menu.Bloxstrap.Description" xml:space="preserve">
-    <value>Konfiguiraj opcije povezane sa samim ponašanjem Corestrapa.</value>
+  <data name="Menu.Kitestrap.Description" xml:space="preserve">
+    <value>Konfiguiraj opcije povezane sa samim ponašanjem Kitestrapa.</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Title" xml:space="preserve">
     <value>Omogućite slanje analitike</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Description" xml:space="preserve">
     <value>Anonimno je i ništa loše, obećavam. Za uvid u to šta prikupljamo i zašto, pogledajte našu [politiku privatnosti]({0}).</value>
   </data>
   <data name="Common.Analytics" xml:space="preserve">
@@ -1057,7 +1057,7 @@ Dok je omogućen, automatski će pokrenuti Roblox nakon zatvaranja postavki i po
 Želite li omogućiti testni način rada?</value>
   </data>
   <data name="About.Translators.Description" xml:space="preserve">
-    <value>Svi Corestrapovi prijevodi su nabavljeni preko [Crowdin]({0}). Svi koji su ovdje navedeni su ljudi koji su velikodušno uložili svoje vrijeme i trud kako bi pomogli lokalizaciju Corestrapa. Veliko hvala svima ovdje!</value>
+    <value>Svi Kitestrapovi prijevodi su nabavljeni preko [Crowdin]({0}). Svi koji su ovdje navedeni su ljudi koji su velikodušno uložili svoje vrijeme i trud kako bi pomogli lokalizaciju Kitestrapa. Veliko hvala svima ovdje!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Instaliraj</value>
@@ -1085,19 +1085,19 @@ Zatvorite sve aplikacije koje možda koriste Robloxove datoteke i ponovo ih pokr
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Izvoz</value>
-    <comment>Currently used under the "Corestrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Kitestrap" settings tab for the button to export diagnostic data</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Title" xml:space="preserve">
     <value>Izvezi dijagnostičkih podataka</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Description" xml:space="preserve">
     <value>Sakupi informacije koje se mogu prenijeti na internet kako biste riješili problem koji imate.</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportConfig" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportConfig" xml:space="preserve">
     <value>Kitestrap konfiguracija</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportLogs" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportLogs" xml:space="preserve">
     <value>Svi Kitestrap zapisnici</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
@@ -1284,7 +1284,7 @@ Neće sve modifikacije biti prisutne u trenutnom lansiranju.</value>
   <data name="CustomTheme.Errors.SetupFailed" xml:space="preserve">
     <value>Neuspjelo postavljanje prilagođenog pokretača: {0}.
 Zadano na {1}.</value>
-    <comment>{0} is the error reason, {1} is the theme name (e.g. Corestrap (Classic))</comment>
+    <comment>{0} is the error reason, {1} is the theme name (e.g. Kitestrap (Classic))</comment>
   </data>
   <data name="Menu.Appearance.CustomThemes.NoneSelected" xml:space="preserve">
     <value>Nije odabrana prilagođena tema.</value>

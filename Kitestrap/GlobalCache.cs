@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap
+﻿namespace Kitestrap
 {
     public static class GlobalCache
     {

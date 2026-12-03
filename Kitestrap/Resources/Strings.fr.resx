@@ -157,7 +157,7 @@
   <data name="Bootstrapper.Status.Upgrading" xml:space="preserve">
     <value>Mise à jour de {product}...</value>
   </data>
-  <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
+  <data name="Bootstrapper.Status.UpgradingKitestrap" xml:space="preserve">
     <value>Obtention de la dernière version de Kitestrap...</value>
   </data>
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
@@ -1061,13 +1061,13 @@ Veuillez supprimer manuellement Kitestrap.exe de l'emplacement d'installation ou
   <data name="About.Supporters.OneOff" xml:space="preserve">
     <value>Unique</value>
   </data>
-  <data name="Menu.Bloxstrap.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Description" xml:space="preserve">
     <value>Configurer les options liées au comportement de Kitestrap lui-même.</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Title" xml:space="preserve">
     <value>Activer l'envoi d'analytics</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Description" xml:space="preserve">
     <value>C'est anonyme et rien de mal, promis. Pour avoir un aperçu de ce que nous recueillons et pourquoi, voyez notre [politique de confidentialité]({0}).</value>
   </data>
   <data name="Common.Analytics" xml:space="preserve">
@@ -1119,19 +1119,19 @@ Veuillez fermer toutes les applications qui pourraient utiliser les fichiers de 
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Exporter</value>
-    <comment>Currently used under the "Corestrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Kitestrap" settings tab for the button to export diagnostic data</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Title" xml:space="preserve">
     <value>Exporter les données de diagnostic</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Description" xml:space="preserve">
     <value>Rassemble des informations qui peuvent être téléchargées en ligne pour dépanner un problème que vous rencontrez.</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportConfig" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportConfig" xml:space="preserve">
     <value>Configuration de Kitestrap</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportLogs" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportLogs" xml:space="preserve">
     <value>Tous les logs de Kitestrap</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
@@ -1316,7 +1316,7 @@ Veuillez fermer toutes les applications qui pourraient utiliser les fichiers de 
   <data name="CustomTheme.Errors.SetupFailed" xml:space="preserve">
     <value>Échec de la configuration du bootstrapper personnalisé : {0}.
 Retour à la valeur par défaut {1}.</value>
-    <comment>{0} is the error reason, {1} is the theme name (e.g. Corestrap (Classic))</comment>
+    <comment>{0} is the error reason, {1} is the theme name (e.g. Kitestrap (Classic))</comment>
   </data>
   <data name="Menu.Appearance.CustomThemes.NoneSelected" xml:space="preserve">
     <value>Aucun thème personnalisé sélectionné.</value>

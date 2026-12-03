@@ -7,11 +7,11 @@ using ICSharpCode.AvalonEdit.Editing;
 using ICSharpCode.AvalonEdit.Highlighting.Xshd;
 using ICSharpCode.AvalonEdit.Highlighting;
 
-using Bloxstrap.UI.Elements.Base;
-using Bloxstrap.UI.ViewModels.Editor;
+using Kitestrap.UI.Elements.Base;
+using Kitestrap.UI.ViewModels.Editor;
 using System.Windows;
 
-namespace Bloxstrap.UI.Elements.Editor
+namespace Kitestrap.UI.Elements.Editor
 {
     /// <summary>
     /// Interaction logic for BootstrapperEditorWindow.xaml

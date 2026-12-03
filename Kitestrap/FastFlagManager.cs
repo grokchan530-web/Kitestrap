@@ -1,6 +1,6 @@
-﻿using Bloxstrap.Enums.FlagPresets;
+﻿using Kitestrap.Enums.FlagPresets;
 
-namespace Bloxstrap
+namespace Kitestrap
 {
     public class FastFlagManager : JsonManager<Dictionary<string, object>>
     {

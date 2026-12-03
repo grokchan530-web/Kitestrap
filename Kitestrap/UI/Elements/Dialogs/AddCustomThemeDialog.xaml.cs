@@ -1,10 +1,10 @@
-﻿using Bloxstrap.UI.Elements.Base;
-using Bloxstrap.UI.ViewModels.Dialogs;
+﻿using Kitestrap.UI.Elements.Base;
+using Kitestrap.UI.ViewModels.Dialogs;
 using Microsoft.Win32;
 using System.IO.Compression;
 using System.Windows;
 
-namespace Bloxstrap.UI.Elements.Dialogs
+namespace Kitestrap.UI.Elements.Dialogs
 {
     /// <summary>
     /// Interaction logic for AddCustomThemeDialog.xaml

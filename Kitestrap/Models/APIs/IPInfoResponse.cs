@@ -1,4 +1,4 @@
-namespace Bloxstrap.Models.APIs
+namespace Kitestrap.Models.APIs
 {
     public class IPInfoResponse
     {

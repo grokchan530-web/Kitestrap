@@ -1,7 +1,7 @@
 ﻿using System.Windows;
-using Bloxstrap.Resources;
+using Kitestrap.Resources;
 
-namespace Bloxstrap.Utility
+namespace Kitestrap.Utility
 {
     internal static class Shortcut
     {

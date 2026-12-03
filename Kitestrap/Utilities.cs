@@ -1,7 +1,7 @@
-﻿using Bloxstrap.AppData;
+﻿using Kitestrap.AppData;
 using System.ComponentModel;
 
-namespace Bloxstrap
+namespace Kitestrap
 {
     static class Utilities
     {

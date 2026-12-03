@@ -157,7 +157,7 @@
   <data name="Bootstrapper.Status.Upgrading" xml:space="preserve">
     <value>正在更新 {product}...</value>
   </data>
-  <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
+  <data name="Bootstrapper.Status.UpgradingKitestrap" xml:space="preserve">
     <value>正在取得新版 Kitestrap...</value>
   </data>
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
@@ -381,7 +381,7 @@
     <value>Kitestrap 已經更新至 v{0}</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>你目前運行的Corestrap版本和你目前已安裝的版本不同。請問你要升級目前已安裝的版本嗎？</value>
+    <value>你目前運行的Kitestrap版本和你目前已安裝的版本不同。請問你要升級目前已安裝的版本嗎？</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
     <value>貢獻者</value>
@@ -390,7 +390,7 @@
     <value>代碼</value>
   </data>
   <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>以下是對Corestrap有顯著貢獻的人，幫助它成為現在的樣子。</value>
+    <value>以下是對Kitestrap有顯著貢獻的人，幫助它成為現在的樣子。</value>
   </data>
   <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
     <value>功能建議</value>
@@ -463,13 +463,13 @@
     <value>標題</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>設定Corestrap的主題。</value>
+    <value>設定Kitestrap的主題。</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>全局主題</value>
   </data>
   <data name="Menu.Appearance.Icon.Description" xml:space="preserve">
-    <value>選擇Corestrap的圖示。</value>
+    <value>選擇Kitestrap的圖示。</value>
   </data>
   <data name="Menu.Appearance.Icon.Title" xml:space="preserve">
     <value>圖標</value>
@@ -490,7 +490,7 @@
     <value>Kitestrap 在啟動 Roblox 時會自動進行檢查目前版本並且更新（如果有的話）。</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>自動更新Corestrap</value>
+    <value>自動更新Kitestrap</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>防止因意外啟動另一個Roblox程式而導致當前運行的程式被關閉。</value>
@@ -601,10 +601,10 @@
     <value>圖標文件</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Corestrap無法在此處資料夾安裝，請選擇在其他位置安裝，或點擊“重設”按鈕來使用其預設安裝路徑。</value>
+    <value>Kitestrap無法在此處資料夾安裝，請選擇在其他位置安裝，或點擊“重設”按鈕來使用其預設安裝路徑。</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>您所選擇用來安裝Corestrap的資料夾已經存在而且還有其他檔案。強烈建議將Corestrap安裝到自己的獨立資料夾中。
+    <value>您所選擇用來安裝Kitestrap的資料夾已經存在而且還有其他檔案。強烈建議將Kitestrap安裝到自己的獨立資料夾中。
 
 建議更改為以下路徑：
 {0}
@@ -617,7 +617,7 @@
     <value>你必須設置一個安裝路徑</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Corestrap對您選擇的安裝路徑沒有寫入權限，請選擇其他路徑。</value>
+    <value>Kitestrap對您選擇的安裝路徑沒有寫入權限，請選擇其他路徑。</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>活動追蹤</value>
@@ -769,7 +769,7 @@
     <value>語言</value>
   </data>
   <data name="Menu.Appearance.Language.Description" xml:space="preserve">
-    <value>重新啟動Corestrap以讓變更生效。</value>
+    <value>重新啟動Kitestrap以讓變更生效。</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023（V4 + 最新UI）</value>
@@ -823,7 +823,7 @@
     <value>'{0}' 的輸入無效，因為數值必須為整數。</value>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>這次啟動的日誌文件沒有被寫入因為Corestrap未能寫入至在'{0}'的文件夾</value>
+    <value>這次啟動的日誌文件沒有被寫入因為Kitestrap未能寫入至在'{0}'的文件夾</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>預設</value>
@@ -1096,13 +1096,13 @@ Kitestrap 安裝位置為「{1}」。</value>
   <data name="About.Supporters.OneOff" xml:space="preserve">
     <value>一次性</value>
   </data>
-  <data name="Menu.Bloxstrap.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Description" xml:space="preserve">
     <value>調整 Kitestrap 自身行為相關的選項。</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Title" xml:space="preserve">
     <value>允許 Kitestrap 對數據進行分析</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Description" xml:space="preserve">
     <value>這是匿名的，絕對沒有像政府一樣幹走您的個人資料。我們收集的內容和其原因，請參考我們的[隱私政策]({0})。</value>
   </data>
   <data name="Common.Analytics" xml:space="preserve">
@@ -1157,19 +1157,19 @@ Kitestrap 安裝位置為「{1}」。</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>導出</value>
-    <comment>Currently used under the "Corestrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Kitestrap" settings tab for the button to export diagnostic data</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Title" xml:space="preserve">
     <value>導出診斷數據</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Description" xml:space="preserve">
     <value>收集可以上傳到網際網路的記錄檔，以便排查您所遇到的問題。</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportConfig" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportConfig" xml:space="preserve">
     <value>Kitestrap 設定</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportLogs" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportLogs" xml:space="preserve">
     <value>所有 Kitestrap 記錄檔</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
@@ -1354,7 +1354,7 @@ Kitestrap 安裝位置為「{1}」。</value>
   <data name="CustomTheme.Errors.SetupFailed" xml:space="preserve">
     <value>無法設定自定義的啟動器：{0}。
 正在預設為 {1}。</value>
-    <comment>{0} is the error reason, {1} is the theme name (e.g. Corestrap (Classic))</comment>
+    <comment>{0} is the error reason, {1} is the theme name (e.g. Kitestrap (Classic))</comment>
   </data>
   <data name="Menu.Appearance.CustomThemes.NoneSelected" xml:space="preserve">
     <value>未選取自訂主題。</value>
@@ -1399,7 +1399,7 @@ Kitestrap 安裝位置為「{1}」。</value>
   <data name="Bootstrapper.Status.ShuttingDown" xml:space="preserve">
     <value>正在關閉 {product}</value>
   </data>
-  <data name="LaunchMenu.BloxstrapWiki" xml:space="preserve">
+  <data name="LaunchMenu.KitestrapWiki" xml:space="preserve">
     <value>Kitestrap 百科</value>
   </data>
   <data name="LaunchMenu.RobloxCommunity" xml:space="preserve">

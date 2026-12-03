@@ -2,7 +2,7 @@
 using System.Windows;
 using System.Windows.Markup;
 
-namespace Bloxstrap
+namespace Kitestrap
 {
     internal class Installer
     {
@@ -80,7 +80,7 @@ namespace Bloxstrap
                 uninstallKey.SetValueSafe("UninstallString", $"\"{Paths.Application}\" -uninstall");
             }
 
-            // only register player, for the scenario where the user installs bloxstrap, closes it,
+            // only register player, for the scenario where the user installs kitestrap, closes it,
             // and then launches from the website expecting it to work
             // studio can be implicitly registered when it's first launched manually or if its configuration files are present
             WindowsRegistry.RegisterPlayer();

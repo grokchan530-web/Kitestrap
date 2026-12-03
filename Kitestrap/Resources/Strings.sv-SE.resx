@@ -157,7 +157,7 @@
   <data name="Bootstrapper.Status.Upgrading" xml:space="preserve">
     <value>Uppgraderar {product}...</value>
   </data>
-  <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
+  <data name="Bootstrapper.Status.UpgradingKitestrap" xml:space="preserve">
     <value>Skaffar den nyaste Kitestrap...</value>
   </data>
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
@@ -294,7 +294,7 @@ Klicka för mer information</value>
 Om det inte är fallet, vänligen rapportera detta fel genom en [GitHub-issue]({1}) tillsammans med loggfilen.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Corestrapsundantag</value>
+    <value>Kitestrapsundantag</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Egen</value>
@@ -739,7 +739,7 @@ Om du väljer "Nej" ignoreras denna varning och installationen fortsätter.</val
     <value>Inställningar sparade!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Corestrapinställningar</value>
+    <value>Kitestrapinställningar</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Välj föredraget språk</value>
@@ -870,14 +870,14 @@ Installationsprocessen kommer att vara snabb och enkel, och du kommer att kunna 
   <data name="Installer.Completion.Text" xml:space="preserve">
     <value>Kitestrap har installerats.
 
-Roblox har inte installerats ännu, det kommer att ske när du startar Roblox med Kitestrap för första gången. Innan du gör det kanske du vill konfigurera Corestraps inställningar först.
+Roblox har inte installerats ännu, det kommer att ske när du startar Roblox med Kitestrap för första gången. Innan du gör det kanske du vill konfigurera Kitestraps inställningar först.
 
 Undvik också att använda genvägen "Roblox Player" för att starta Roblox, eftersom då startar inte Kitestrap. Om Kitestrap inte startas när du startar Roblox från Roblox-webbsidan, starta Roblox med Kitestrap en gång från skrivbordet för att fixa det.
 
 Vad skulle du vilja göra?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Konfigurera Corestraps inställningar</value>
+    <value>Konfigurera Kitestraps inställningar</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Justera med alla funktioner som den har att erbjuda</value>
@@ -916,7 +916,7 @@ Kitestrap installerades vid "{1}".</value>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
     <value>Kolla [Kitestrap-wikin]({0}) först för att se om detta problem redan har en fix.
 
-Om det inte är fallet, vänligen rapportera detta fel till de ansvariga för denna fork. Rapportera inte detta vid Corestraps GitHub-issues, eftersom detta är en inofficiell version av Kitestrap.</value>
+Om det inte är fallet, vänligen rapportera detta fel till de ansvariga för denna fork. Rapportera inte detta vid Kitestraps GitHub-issues, eftersom detta är en inofficiell version av Kitestrap.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Installer.Install.Shortcuts.Description" xml:space="preserve">
@@ -1051,10 +1051,10 @@ Ta manuellt bort Kitestrap.exe från installationsplatsen eller försök starta 
     <value>Extrahera Roblox-ikoner till en mapp</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Låter dig använda Corestraps utbud av Roblox ikoner för dina genvägar. [Visa hur.]({0})</value>
+    <value>Låter dig använda Kitestraps utbud av Roblox ikoner för dina genvägar. [Visa hur.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Kitestrap kan inte skriva till Windows-registret. Det beror förmodligen på ett antivirus som orsakar problem. Kontrollera att det inte finns något som skulle begränsa Corestraps funktion.</value>
+    <value>Kitestrap kan inte skriva till Windows-registret. Det beror förmodligen på ett antivirus som orsakar problem. Kontrollera att det inte finns något som skulle begränsa Kitestraps funktion.</value>
   </data>
   <data name="About.Supporters.Monthly" xml:space="preserve">
     <value>Månadsvis</value>
@@ -1062,13 +1062,13 @@ Ta manuellt bort Kitestrap.exe från installationsplatsen eller försök starta 
   <data name="About.Supporters.OneOff" xml:space="preserve">
     <value>Engångsdonationer</value>
   </data>
-  <data name="Menu.Bloxstrap.Description" xml:space="preserve">
-    <value>Konfigurera alternativ relaterade till Corestraps beteende i sig.</value>
+  <data name="Menu.Kitestrap.Description" xml:space="preserve">
+    <value>Konfigurera alternativ relaterade till Kitestraps beteende i sig.</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Title" xml:space="preserve">
     <value>Skicka telemetri</value>
   </data>
-  <data name="Menu.Bloxstrap.Analytics.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.Analytics.Description" xml:space="preserve">
     <value>Det är anonymt och inget ont. För att se vad vi samlar in och varför, se vår [integritetspolicy]({0}).</value>
   </data>
   <data name="Common.Analytics" xml:space="preserve">
@@ -1092,7 +1092,7 @@ När testläge är aktiverat kommer Kitestrap automatiskt att starta Roblox efte
 Vill du aktivera testläge?</value>
   </data>
   <data name="About.Translators.Description" xml:space="preserve">
-    <value>Alla Corestraps översättningar är insamlade med crowdsourcing via [Crowdin]({0}). Alla listade här är människor som frivilligt lagt ner sin tid och ansträngning för att hjälpa till at lokalisera Kitestrap. Ett stort tack till alla här!</value>
+    <value>Alla Kitestraps översättningar är insamlade med crowdsourcing via [Crowdin]({0}). Alla listade här är människor som frivilligt lagt ner sin tid och ansträngning för att hjälpa till at lokalisera Kitestrap. Ett stort tack till alla här!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Installera</value>
@@ -1120,19 +1120,19 @@ Var vänlig och stäng applikationer som kan använda Roblox filer, och starta s
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Exportera</value>
-    <comment>Currently used under the "Corestrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Kitestrap" settings tab for the button to export diagnostic data</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Title" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Title" xml:space="preserve">
     <value>Exportera diagnostiskdata</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.Description" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.Description" xml:space="preserve">
     <value>Samla in information om eventuella fel som uppstår.</value>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportConfig" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportConfig" xml:space="preserve">
     <value>Kitestrap-konfiguration</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
-  <data name="Menu.Bloxstrap.ExportData.ExportLogs" xml:space="preserve">
+  <data name="Menu.Kitestrap.ExportData.ExportLogs" xml:space="preserve">
     <value>Alla Kitestrap loggfiler</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
@@ -1317,7 +1317,7 @@ Var vänlig och stäng applikationer som kan använda Roblox filer, och starta s
   <data name="CustomTheme.Errors.SetupFailed" xml:space="preserve">
     <value>Misslyckades med att konfigurera egen startprogram: {0}.
 Använder {1} istället.</value>
-    <comment>{0} is the error reason, {1} is the theme name (e.g. Corestrap (Classic))</comment>
+    <comment>{0} is the error reason, {1} is the theme name (e.g. Kitestrap (Classic))</comment>
   </data>
   <data name="Menu.Appearance.CustomThemes.NoneSelected" xml:space="preserve">
     <value>Inget eget tema valt.</value>

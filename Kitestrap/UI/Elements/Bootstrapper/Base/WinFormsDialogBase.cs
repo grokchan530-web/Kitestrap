@@ -1,15 +1,15 @@
 ﻿using System.Windows.Forms;
 using System.Windows.Shell;
 
-using Bloxstrap.UI.Utility;
+using Kitestrap.UI.Utility;
 
-namespace Bloxstrap.UI.Elements.Bootstrapper.Base
+namespace Kitestrap.UI.Elements.Bootstrapper.Base
 {
     public class WinFormsDialogBase : Form, IBootstrapperDialog
     {
         public const int TaskbarProgressMaximum = 100;
 
-        public Bloxstrap.Bootstrapper? Bootstrapper { get; set; }
+        public Kitestrap.Bootstrapper? Bootstrapper { get; set; }
 
         private bool _isClosing;
 

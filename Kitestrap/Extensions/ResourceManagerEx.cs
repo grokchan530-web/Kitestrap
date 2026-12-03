@@ -1,6 +1,6 @@
 ﻿using System.Resources;
 
-namespace Bloxstrap.Extensions
+namespace Kitestrap.Extensions
 {
     static class ResourceManagerEx
     {

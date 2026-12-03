@@ -1,4 +1,4 @@
-namespace Bloxstrap
+namespace Kitestrap
 {
     internal static class StaticContent
     {

@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap.Exceptions
+﻿namespace Kitestrap.Exceptions
 {
     public class InvalidChannelException : Exception
     {

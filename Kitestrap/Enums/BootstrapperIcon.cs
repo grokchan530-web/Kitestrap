@@ -1,9 +1,9 @@
-﻿namespace Bloxstrap.Enums
+﻿namespace Kitestrap.Enums
 {
     public enum BootstrapperIcon
     {
         [EnumName(StaticName = "Kitestrap")]
-        IconBloxstrap,
+        IconKitestrap,
         [EnumName(StaticName = "2008")]
         Icon2008,
         [EnumName(StaticName = "2011")]

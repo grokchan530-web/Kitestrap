@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap.Models.SettingTasks
+﻿namespace Kitestrap.Models.SettingTasks
 {
     public class ShortcutTask : BoolBaseTask
     {

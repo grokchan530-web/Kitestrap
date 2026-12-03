@@ -1,6 +1,6 @@
-﻿using Bloxstrap.RobloxInterfaces;
+﻿using Kitestrap.RobloxInterfaces;
 
-namespace Bloxstrap.Models.Manifest
+namespace Kitestrap.Models.Manifest
 {
     public class FileManifest : List<ManifestFile>
     {

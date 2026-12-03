@@ -1,12 +1,12 @@
 ﻿using System.Collections.ObjectModel;
 
-namespace Bloxstrap.Models.Persistable
+namespace Kitestrap.Models.Persistable
 {
     public class Settings
     {
-        // bloxstrap configuration
+        // kitestrap configuration
         public BootstrapperStyle BootstrapperStyle { get; set; } = BootstrapperStyle.FluentDialog;
-        public BootstrapperIcon BootstrapperIcon { get; set; } = BootstrapperIcon.IconBloxstrap;
+        public BootstrapperIcon BootstrapperIcon { get; set; } = BootstrapperIcon.IconKitestrap;
         public string BootstrapperTitle { get; set; } = App.ProjectName;
         public string BootstrapperIconCustomLocation { get; set; } = "";
         public Theme Theme { get; set; } = Theme.Default;

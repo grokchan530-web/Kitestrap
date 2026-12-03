@@ -2,11 +2,11 @@
 using System.Windows.Input;
 using CommunityToolkit.Mvvm.Input;
 
-using Bloxstrap.Resources;
+using Kitestrap.Resources;
 
 using Microsoft.Win32;
 
-namespace Bloxstrap.UI.ViewModels.Installer
+namespace Kitestrap.UI.ViewModels.Installer
 {
     public class CompletionViewModel
     {

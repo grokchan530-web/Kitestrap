@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap
+﻿namespace Kitestrap
 {
     static class Paths
     {

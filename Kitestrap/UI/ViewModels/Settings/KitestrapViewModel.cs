@@ -4,7 +4,7 @@ using CommunityToolkit.Mvvm.Input;
 using ICSharpCode.SharpZipLib.Zip;
 using Microsoft.Win32;
 
-namespace Bloxstrap.UI.ViewModels.Settings
+namespace Kitestrap.UI.ViewModels.Settings
 {
     public class KitestrapViewModel : NotifyPropertyChangedViewModel
     {

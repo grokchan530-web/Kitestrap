@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap.Enums
+﻿namespace Kitestrap.Enums
 {
     public enum BootstrapperStyle
     {

@@ -7,7 +7,7 @@ using System.Windows.Input;
 
 using CommunityToolkit.Mvvm.Input;
 
-namespace Bloxstrap.UI.ViewModels.Dialogs
+namespace Kitestrap.UI.ViewModels.Dialogs
 {
     internal class LanguageSelectorViewModel
     {

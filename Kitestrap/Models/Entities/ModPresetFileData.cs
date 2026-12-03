@@ -1,7 +1,7 @@
 ﻿using System.Security.Cryptography;
 using System.Windows.Markup;
 
-namespace Bloxstrap.Models.Entities
+namespace Kitestrap.Models.Entities
 {
     public class ModPresetFileData
     {

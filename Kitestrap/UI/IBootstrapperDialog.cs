@@ -1,7 +1,7 @@
 ﻿using System.Windows.Forms;
 using System.Windows.Shell;
 
-namespace Bloxstrap.UI
+namespace Kitestrap.UI
 {
     public interface IBootstrapperDialog
     {

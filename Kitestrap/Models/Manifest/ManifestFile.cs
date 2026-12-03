@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap.Models.Manifest
+﻿namespace Kitestrap.Models.Manifest
 {
     public class ManifestFile
     {

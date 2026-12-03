@@ -1,4 +1,4 @@
-﻿namespace Bloxstrap.Models.BloxstrapRPC
+﻿namespace Kitestrap.Models.KitestrapRPC
 {
     class RichPresenceImage
     {
