@@ -1,4 +1,4 @@
-name: Attach alpha Windows executable
+name: Publish Windows alpha 2
 on:
   workflow_dispatch:
 
@@ -22,18 +22,18 @@ jobs:
       - name: Publish Windows x64
         shell: pwsh
         run: |
-          dotnet publish Kitestrap/Kitestrap.csproj -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:CommitHash=$env:GITHUB_SHA -p:CommitRef=tag/v1.0.0-alpha-1 -o publish
+          dotnet publish Kitestrap/Kitestrap.csproj -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:CommitHash=$env:GITHUB_SHA -p:CommitRef=tag/v1.0.0-alpha-2 -o publish
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          Move-Item publish/Kitestrap.exe publish/Kitestrap-v1.0.0-alpha-1-win-x64.exe
-          Get-FileHash publish/Kitestrap-v1.0.0-alpha-1-win-x64.exe -Algorithm SHA256
+          Move-Item publish/Kitestrap.exe publish/Kitestrap-v1.0.0-alpha-2-win-x64.exe
+          Get-FileHash publish/Kitestrap-v1.0.0-alpha-2-win-x64.exe -Algorithm SHA256
 
       - uses: actions/upload-artifact@v7
         with:
           name: kitestrap-alpha-windows-x64
-          path: publish/Kitestrap-v1.0.0-alpha-1-win-x64.exe
+          path: publish/Kitestrap-v1.0.0-alpha-2-win-x64.exe
           if-no-files-found: error
 
-  attach:
+  release:
     needs: build
     runs-on: ubuntu-latest
     permissions:
@@ -43,8 +43,22 @@ jobs:
         with:
           name: kitestrap-alpha-windows-x64
 
-      - name: Attach executable to the existing prerelease
+      - name: Publish prerelease with the Windows executable
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-        run: gh release upload v1.0.0-alpha-1 Kitestrap-v1.0.0-alpha-1-win-x64.exe
+        run: |
+          gh release create v1.0.0-alpha-2 Kitestrap-v1.0.0-alpha-2-win-x64.exe \
+            --target "$GITHUB_SHA" --prerelease --title "Kitestrap 1.0.0-alpha-2" --notes-file - <<'NOTES'
+          ## What's new
+
+          - Browse Roblox games in a card grid with artwork. Search by game name or place ID and save favorites locally.
+          - Open Roblox game pages and private-server invites inside Kitestrap.
+          - Use Roblox's official Quick Login and account switching in a dedicated local browser profile.
+
+          ## Windows download
+
+          Download **Kitestrap-v1.0.0-alpha-2-win-x64.exe** from Assets. It requires the .NET 6 Desktop Runtime (x64) and Microsoft Edge WebView2 Runtime.
+
+          This is a prerelease. Report issues at https://github.com/grokchan530-web/Kitestrap/issues.
+          NOTES
