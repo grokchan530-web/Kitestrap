@@ -8,13 +8,13 @@ using Bloxstrap.UI.ViewModels.Settings;
 namespace Bloxstrap.UI.Elements.Settings.Pages
 {
     /// <summary>
-    /// Interaction logic for BloxstrapPage.xaml
+    /// Interaction logic for KitestrapPage.xaml
     /// </summary>
-    public partial class BloxstrapPage
+    public partial class KitestrapPage
     {
-        public BloxstrapPage()
+        public KitestrapPage()
         {
-            DataContext = new BloxstrapViewModel();
+            DataContext = new KitestrapViewModel();
             InitializeComponent();
         }
     }

@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="Bloxstrap/Resources/WordmarkDark.png">
-    <img src="Bloxstrap/Resources/WordmarkLight.png" width="380" alt="Kitestrap">
+    <source media="(prefers-color-scheme: dark)" srcset="Kitestrap/Resources/WordmarkDark.png">
+    <img src="Kitestrap/Resources/WordmarkLight.png" width="380" alt="Kitestrap">
   </picture>
 </p>
 

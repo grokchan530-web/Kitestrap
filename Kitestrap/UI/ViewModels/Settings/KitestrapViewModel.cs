@@ -6,7 +6,7 @@ using Microsoft.Win32;
 
 namespace Bloxstrap.UI.ViewModels.Settings
 {
-    public class BloxstrapViewModel : NotifyPropertyChangedViewModel
+    public class KitestrapViewModel : NotifyPropertyChangedViewModel
     {
         public bool UpdateCheckingEnabled
         {
@@ -68,7 +68,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
 
         private void AddFilesToZipStream(ZipOutputStream zipStream, IEnumerable<string> files, string directory)
         {
-            const string LOG_IDENT = "BloxstrapViewModel::AddFilesToZipStream";
+            const string LOG_IDENT = "KitestrapViewModel::AddFilesToZipStream";
 
             foreach (string file in files)
             {

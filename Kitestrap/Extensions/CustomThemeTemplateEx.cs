@@ -4,7 +4,7 @@ namespace Bloxstrap.Extensions
 {
     static class CustomThemeTemplateEx
     {
-        const string EXAMPLES_URL = StaticContent.WebsiteBase + "/tree/main/Bloxstrap/Resources";
+        const string EXAMPLES_URL = StaticContent.WebsiteBase + "/tree/main/Kitestrap/Resources";
 
         public static string GetFileName(this CustomThemeTemplate template)
         {
